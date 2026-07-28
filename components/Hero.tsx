@@ -7,7 +7,7 @@ import { CONTACT_INFO, WA_MESSAGES, getWhatsappLink } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#D0CBCD] lg:bg-white py-10 sm:py-20 lg:py-28 min-h-[500px] lg:min-h-[850px] xl:min-h-[920px] flex items-center">
+    <section className="relative overflow-hidden bg-[#FEFEFE] lg:bg-white py-10 sm:py-20 lg:py-28 min-h-[500px] lg:min-h-[850px] xl:min-h-[920px] flex items-center">
       {/* Desktop Background Image (Hidden on mobile) */}
       <div className="absolute inset-0 z-0 hidden lg:block">
         <Image

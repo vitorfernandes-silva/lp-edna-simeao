@@ -51,9 +51,15 @@ export function AboutMe() {
               </div>
             </div>
 
-            <div className="space-y-3 text-base text-[#4A4A4A] leading-relaxed">
+            <div className="space-y-4 text-base sm:text-lg text-[#3A3A3A] leading-relaxed">
               <p>
-                Ao longo dos meus <strong className="text-[#1A1A1A]">11 anos de prática clínica</strong>, estruturei um atendimento focado na singularidade de cada fase de vida. Entendo que momentos como a maternidade, a menopausa ou a descoberta de Altas Habilidades exigem uma escuta acolhedora, ética e sem julgamentos, aliada a técnicas eficientes.
+                Sou <strong className="text-[#1A1A1A]">Maria Edna Mota Simeão</strong>, psicóloga clínica com atuação fundamentada na Terapia Cognitivo-Comportamental (TCC). Há mais de 11 anos acompanho pessoas em diferentes fases da vida, ajudando-as a compreender seus pensamentos, emoções e comportamentos para construir uma vida mais saudável e coerente com seus valores.
+              </p>
+              <p>
+                Ao longo da minha trajetória, encontrei um propósito muito claro: acolher mulheres que atravessam momentos de profundas transformações — como a maternidade, a perimenopausa e a menopausa — sem perder de vista sua história, sua identidade e seus relacionamentos.
+              </p>
+              <p>
+                Também atuo na avaliação e acompanhamento de adolescentes e adultos com Altas Habilidades/Superdotação, bem como na orientação de suas famílias.
               </p>
             </div>
 

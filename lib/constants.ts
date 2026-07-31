@@ -12,7 +12,7 @@ export const CONTACT_INFO = {
 };
 
 export const TRANSFORMATION_STATEMENT = 
-  "Acolho mulheres que atravessam a maternidade e a menopausa, assim como pessoas com Altas Habilidades, para transformar autoconhecimento em equilíbrio emocional, relações mais saudáveis e uma vida vivida com autenticidade e propósito.";
+  "Você não precisa enfrentar sozinha as mudanças que a vida trouxe. Psicoterapia baseada em evidências para mulheres que vivem os desafios da maternidade, da perimenopausa e da menopausa, e atendimento especializado em Altas Habilidades/Superdotação.";
 
 export const ACADEMIC_BACKGROUND = [
   "Graduação em Psicologia pela Faculdade Evangélica do Paraná",
@@ -23,13 +23,13 @@ export const ACADEMIC_BACKGROUND = [
 ];
 
 export const WA_MESSAGES = {
-  default: "Olá, Edna! Encontrei seu site e gostaria de agendar uma sessão.",
-  hero: "Olá, Edna! Gostaria de agendar uma sessão de terapia online.",
-  specialties: "Olá, Edna! Quero saber mais sobre o atendimento especializado.",
-  methodology: "Olá, Edna! Gostaria de agendar minha consulta baseada em TCC.",
-  about: "Olá, Edna! Gostaria de conhecer melhor o atendimento e agendar.",
+  default: "Olá, Edna! Gostaria de agendar uma conversa sobre o meu momento de vida.",
+  hero: "Olá, Edna! Gostaria de agendar uma conversa.",
+  specialties: "Olá, Edna! Gostaria de saber mais sobre o atendimento especializado.",
+  methodology: "Olá, Edna! Gostaria de agendar uma conversa sobre a sua forma de cuidar.",
+  about: "Olá, Edna! Gostaria de conhecer melhor seu atendimento e agendar.",
   faq: "Olá, Edna! Tenho uma dúvida sobre as especialidades antes de agendar.",
-  floating: "Olá, Edna! Gostaria de agendar uma sessão online via WhatsApp.",
+  floating: "Olá, Edna! Gostaria de agendar uma conversa via WhatsApp.",
 };
 
 export function getWhatsappLink(message: string = WA_MESSAGES.default): string {

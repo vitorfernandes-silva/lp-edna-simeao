@@ -11,11 +11,12 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
   const navItems = [
-    { label: "O Tratamento", href: "#tratamento" },
     { label: "Sobre Mim", href: "#sobre-mim" },
-    { label: "Depoimentos", href: "#depoimentos" },
+    { label: "Áreas de Atuação", href: "#tratamento" },
+    { label: "Minha Forma de Cuidar", href: "#metodologia" },
+    { label: "Diferenciais", href: "#diferenciais" },
+    { label: "O Que Esperar", href: "#expectativas" },
     { label: "FAQ", href: "#faq" },
-    { label: "Localização", href: "#localizacao" },
   ];
 
   return (

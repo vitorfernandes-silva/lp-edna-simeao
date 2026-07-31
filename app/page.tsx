@@ -1,8 +1,9 @@
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import { Identification } from "@/components/Identification";
+import { AboutMe } from "@/components/AboutMe";
 import { Specialties } from "@/components/Specialties";
 import { Methodology } from "@/components/Methodology";
-import { AboutMe } from "@/components/AboutMe";
 import { Testimonials } from "@/components/Testimonials";
 import { InstagramFeed } from "@/components/InstagramFeed";
 import { FAQ } from "@/components/FAQ";
@@ -19,16 +20,19 @@ export default function Home() {
       {/* Hero Section */}
       <Hero />
 
-      {/* Specialties ("Essa terapia é para você que") */}
-      <Specialties />
+      {/* Identification ("Talvez você esteja vivendo algo assim...") */}
+      <Identification />
 
-      {/* Methodology ("Venha conhecer meu trabalho") */}
-      <Methodology />
-
-      {/* About Me ("Sobre mim") */}
+      {/* About Me ("Sua apresentação") */}
       <AboutMe />
 
-      {/* Testimonials ("Depoimentos") */}
+      {/* Specialties ("Áreas de Atuação") */}
+      <Specialties />
+
+      {/* Methodology ("Minha forma de cuidar" & "Diferenciais") */}
+      <Methodology />
+
+      {/* Expectations ("O que você pode esperar da terapia") */}
       <Testimonials />
 
       {/* Instagram Feed */}

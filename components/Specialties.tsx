@@ -9,40 +9,31 @@ export function Specialties() {
     {
       id: "saude-mulher",
       title: "Saúde Mental da Mulher",
-      badge: "Gravidez ao Climatério",
+      badge: "Cuidado & Acolhimento",
       icon: HeartHandshake,
-      description:
-        "Suporte acolhedor em momentos decisivos da vida feminina, cobrindo a gestação, o puerpério (pós-parto), a sobrecarga materna e as transformações emocionais da perimenopausa e menopausa.",
       details: [
-        "Psicologia perinatal: acompanhamento na gestação e puerpério",
-        "Manejando sobrecarga materna e ressignificação de papéis",
-        "Acolhimento nas oscilações de humor e autoestima na menopausa",
+        "Ansiedade",
+        "Estresse",
+        "Maternidade",
+        "Pós-parto",
+        "Perimenopausa",
+        "Menopausa",
+        "Autoestima",
+        "Burnout",
+        "Relacionamentos",
       ],
     },
     {
-      id: "altas-habilidades-adultos",
-      title: "Altas Habilidades / Superdotação",
-      badge: "Identificação Tardia (18 a 50 anos)",
+      id: "altas-habilidades",
+      title: "Altas Habilidades e Superdotação",
+      badge: "Atendimento Especializado",
       icon: Brain,
-      description:
-        "Atendimento especializado para jovens (18 a 25 anos) e adultos (26 a 50 anos) que tiveram identificação tardia de AH/SD ou buscam compreender seu funcionamento cognitivo e emocional.",
       details: [
-        "Compreensão do perfil cognitivo e intensidade emocional",
-        "Manejando a hipersensibilidade e a sensação de inadequação",
-        "Desenvolvimento de estratégias de vida com autenticidade",
-      ],
-    },
-    {
-      id: "orientacao-parental",
-      title: "Orientação Parental em AH/SD",
-      badge: "Suporte à Família",
-      icon: Users,
-      description:
-        "Direcionamento para pais que possuem filhos com Altas Habilidades / Superdotação e desejam entender como lidar com os desafios educacionais, comportamentais e emocionais no dia a dia.",
-      details: [
-        "Estratégias práticas para o cotidiano familiar e escolar",
-        "Manejando a dupla excepcionalidade e desafios de sociabilização",
-        "Construção de um ambiente de desenvolvimento saudável",
+        "Avaliação clínica",
+        "Acompanhamento psicológico",
+        "Orientação aos pais",
+        "Jovens",
+        "Adultos",
       ],
     },
   ];
@@ -54,66 +45,68 @@ export function Specialties() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <Badge variant="brown" className="px-3.5 py-1 text-xs font-semibold uppercase tracking-wider">
-            Áreas de Atendimento
+            Áreas de Atuação
           </Badge>
           <h2 className="font-poppins text-3xl font-extrabold text-[#1A1A1A] sm:text-4xl">
-            Essa terapia é para você que busca acolhimento e especialização
+            Como posso te ajudar
           </h2>
           <p className="text-base text-[#4A4A4A] leading-relaxed">
-            Com 11 anos de prática clínica, o acompanhamento é estruturado de forma ética e personalizada para atender demandas específicas com base científica.
+            Atendimento psicológico direcionado e embasado em evidências para o seu momento de vida.
           </p>
         </div>
 
-        {/* 3 Grid Cards */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* 2 Main Grid Cards */}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {specialtiesList.map((item) => {
             const Icon = item.icon;
             return (
               <Card
                 key={item.id}
-                className="group relative flex flex-col justify-between overflow-hidden border border-neutral-200/80 bg-white p-2 shadow-lg rounded-3xl hover:shadow-xl transition-all duration-300"
+                className="group relative flex flex-col justify-between overflow-hidden border border-neutral-200/80 bg-white p-4 sm:p-6 shadow-lg rounded-3xl hover:shadow-xl transition-all duration-300"
               >
-                <div className="p-6">
-                  {/* Card Icon Header */}
+                <div>
+                  {/* Card Icon & Badge */}
                   <div className="flex items-center justify-between">
                     <div className="h-14 w-14 rounded-2xl bg-[#B80065] text-white flex items-center justify-center shadow-md">
                       <Icon className="h-7 w-7 stroke-[1.75]" />
                     </div>
+                    <Badge variant="brown" className="px-3 py-1 text-xs font-semibold">
+                      {item.badge}
+                    </Badge>
                   </div>
 
-                  {/* Title & Description */}
-                  <CardHeader className="px-0 pt-6 pb-2">
-                    <CardTitle className="text-xl text-[#1A1A1A] font-bold">
+                  {/* Title */}
+                  <CardHeader className="px-0 pt-6 pb-4">
+                    <CardTitle className="text-2xl text-[#1A1A1A] font-extrabold">
                       {item.title}
                     </CardTitle>
                   </CardHeader>
                   
+                  {/* List of items */}
                   <CardContent className="px-0 py-2">
-                    <p className="text-base sm:text-lg text-[#3A3A3A] leading-relaxed mb-5 font-normal">
-                      {item.description}
-                    </p>
-
-                    {/* Bullet list of topics */}
-                    <ul className="space-y-2.5 border-t border-neutral-100 pt-4">
+                    <div className="flex flex-wrap gap-2.5 pt-2">
                       {item.details.map((detail, idx) => (
-                        <li key={idx} className="flex items-start gap-2.5 text-sm text-[#1A1A1A] font-medium">
-                          <span className="h-2 w-2 rounded-full bg-[#B80065] mt-1.5 shrink-0" />
+                        <span
+                          key={idx}
+                          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#FAF6F8] text-[#1A1A1A] text-sm font-semibold border border-[#F2D9E6] shadow-2xs hover:bg-[#F2D9E6]/50 transition-colors"
+                        >
+                          <Sparkles className="h-4 w-4 text-[#B80065] shrink-0" />
                           <span>{detail}</span>
-                        </li>
+                        </span>
                       ))}
-                    </ul>
+                    </div>
                   </CardContent>
                 </div>
 
                 {/* Card Action Link */}
-                <div className="p-6 pt-0">
+                <div className="pt-8">
                   <a
                     href={getWhatsappLink(WA_MESSAGES.specialties)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-between rounded-xl bg-[#B80065] text-white px-4 py-3 text-xs font-bold shadow-sm hover:bg-[#990054] transition-all group/btn"
+                    className="inline-flex w-full items-center justify-between rounded-xl bg-[#B80065] text-white px-5 py-3.5 text-sm font-bold shadow-sm hover:bg-[#990054] transition-all group/btn"
                   >
-                    <span>Saiba como agendar sua consulta</span>
+                    <span>Agendar atendimento para {item.title.split(' ')[0]}</span>
                     <ArrowRight className="h-4 w-4 transform group-hover/btn:translate-x-1 transition-transform" />
                   </a>
                 </div>

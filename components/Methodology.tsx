@@ -1,50 +1,38 @@
 import * as React from "react";
 import Image from "next/image";
-import { MessageCircle, FileCheck, Layers, Heart, LineChart } from "lucide-react";
+import { MessageCircle, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { WA_MESSAGES, getWhatsappLink } from "@/lib/constants";
 
 export function Methodology() {
-  const steps = [
-    {
-      icon: FileCheck,
-      title: "1. Avaliação Inicial Qualificada",
-      description: "Mapeamento aprofundado do histórico de vida, demandas atuais e objetivos com a psicoterapia.",
-    },
-    {
-      icon: Layers,
-      title: "2. Plano Terapêutico Individual",
-      description: "Estruturação de um percurso sob medida com foco na TCC e nas particularidades de cada fase ou perfil cognitivo.",
-    },
-    {
-      icon: Heart,
-      title: "3. Prática Baseada em Evidências",
-      description: "Aplicação de técnicas validadas pela ciência para ressignificação de padrões e fortalecimento da saúde mental.",
-    },
-    {
-      icon: LineChart,
-      title: "4. Autonomia & Evolução Contínua",
-      description: "Desenvolvimento de habilidades emocionais duradouras para relações mais saudáveis e vivência com propósito.",
-    },
+  const differentials = [
+    "Escuta acolhedora",
+    "Psicoterapia baseada em evidências",
+    "Plano terapêutico individualizado",
+    "Psicoeducação para compreender o que está acontecendo",
+    "Estratégias práticas para o dia a dia",
+    "Atendimento online para todo o Brasil e brasileiros no exterior",
   ];
 
   return (
-    <section className="bg-[#F8F7F5] py-16 sm:py-24 border-y border-neutral-200/60 relative overflow-hidden">
+    <section id="metodologia" className="bg-[#FAF8F5] py-16 sm:py-24 border-y border-neutral-200/60 relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        {/* PART 1: Section 5 - Minha forma de cuidar */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* Left Column: Methodology & Credibility */}
+          {/* Left Column: Text for Minha forma de cuidar */}
           <div className="lg:col-span-7 space-y-6">
             <Badge variant="brown" className="px-3.5 py-1 text-xs font-semibold uppercase tracking-wider">
-              Metodologia & Rigor Clínico
+              Filosofia de Trabalho
             </Badge>
 
             <h2 className="font-poppins text-3xl font-extrabold text-[#1A1A1A] sm:text-4xl leading-tight">
-              Venha conhecer a estrutura do trabalho terapêutico
+              Minha forma de cuidar
             </h2>
 
-            {/* Mobile Photo: Rendered directly below the title on mobile only */}
+            {/* Mobile Photo */}
             <div className="block lg:hidden my-4 mx-auto w-full max-w-xs sm:max-w-sm">
               <div className="relative aspect-[3/4] w-full rounded-3xl overflow-hidden border border-neutral-200/80 shadow-xl bg-white">
                 <Image
@@ -56,43 +44,20 @@ export function Methodology() {
               </div>
             </div>
 
-            <p className="text-base text-[#4A4A4A] leading-relaxed">
-              Com <strong className="text-[#1A1A1A]">11 anos de experiência como psicóloga clínica</strong>, meu trabalho une a objetividade da <strong className="text-[#1A1A1A]">Terapia Cognitivo-Comportamental (TCC)</strong> ao acolhimento humanizado da Psicologia Perinatal e da especialização em Altas Habilidades.
-            </p>
-
-            {/* Steps grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              {steps.map((step, idx) => {
-                const Icon = step.icon;
-                return (
-                  <div key={idx} className="rounded-2xl border border-neutral-200/80 bg-[#FFFFFF] p-5 space-y-2.5 shadow-sm">
-                    <div className="flex items-center gap-2.5 text-[#B80065]">
-                      <Icon className="h-6 w-6 shrink-0" />
-                      <h3 className="font-poppins text-base sm:text-lg font-bold text-[#1A1A1A]">{step.title}</h3>
-                    </div>
-                    <p className="text-sm sm:text-base text-[#3A3A3A] leading-relaxed font-normal">{step.description}</p>
-                  </div>
-                );
-              })}
-            </div>
-
-            {/* Secondary CTA */}
-            <div className="pt-4">
-              <Button asChild size="lg" variant="default">
-                <a
-                  href={getWhatsappLink(WA_MESSAGES.methodology)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2"
-                >
-                  <MessageCircle className="h-5 w-5" />
-                  <span>Agende sua consulta online</span>
-                </a>
-              </Button>
+            <div className="space-y-4 text-base sm:text-lg text-[#3A3A3A] leading-relaxed">
+              <p>
+                Acredito que compreender o que acontece com você já é o primeiro passo para a mudança.
+              </p>
+              <p>
+                No processo terapêutico, procuro unir acolhimento, conhecimento científico e estratégias práticas para que cada sessão faça sentido na sua vida cotidiana.
+              </p>
+              <p>
+                Meu objetivo não é oferecer respostas prontas, mas ajudá-la a construir recursos para enfrentar os desafios presentes e futuros com mais autonomia.
+              </p>
             </div>
           </div>
 
-          {/* Right Column: Desktop Photo (IMG_0576.jpg - Hidden on mobile) */}
+          {/* Right Column: Desktop Photo */}
           <div className="lg:col-span-5 hidden lg:flex justify-center">
             <div className="relative w-full max-w-md aspect-[3/4] rounded-3xl overflow-hidden border border-neutral-200/80 shadow-xl bg-white">
               <Image
@@ -105,6 +70,49 @@ export function Methodology() {
           </div>
 
         </div>
+
+        {/* PART 2: Section 6 - O que você encontra no meu atendimento */}
+        <div id="diferenciais" className="mt-20 pt-16 border-t border-neutral-200/80">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
+            <Badge variant="brown" className="px-3.5 py-1 text-xs font-semibold uppercase tracking-wider">
+              Diferenciais
+            </Badge>
+            <h2 className="font-poppins text-3xl font-extrabold text-[#1A1A1A] sm:text-4xl">
+              O que você encontra no meu atendimento
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-6xl mx-auto">
+            {differentials.map((item, idx) => (
+              <div
+                key={idx}
+                className="flex items-center gap-3.5 p-5 rounded-2xl bg-white border border-neutral-200/80 shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div className="h-8 w-8 rounded-full bg-[#B80065] text-white flex items-center justify-center shrink-0">
+                  <CheckCircle className="h-5 w-5" />
+                </div>
+                <span className="text-base font-semibold text-[#1A1A1A]">
+                  {item}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 text-center">
+            <Button asChild size="lg" className="rounded-full px-8 py-6 text-base font-bold shadow-lg">
+              <a
+                href={getWhatsappLink(WA_MESSAGES.methodology)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2"
+              >
+                <MessageCircle className="h-5 w-5" />
+                <span>Agendar uma conversa pelo WhatsApp</span>
+              </a>
+            </Button>
+          </div>
+        </div>
+
       </div>
     </section>
   );

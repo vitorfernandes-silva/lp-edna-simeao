@@ -55,17 +55,17 @@ export function Hero() {
             </div>
 
             {/* 3. Main Headline */}
-            <h1 className="font-poppins text-3xl font-extrabold tracking-tight text-[#1A1A1A] sm:text-4xl lg:text-5xl xl:text-6xl lg:leading-[1.12] xl:leading-[1.12]">
-              Transforme autoconhecimento em{" "}
+            <h1 className="font-poppins text-3xl font-extrabold tracking-tight text-[#1A1A1A] sm:text-4xl lg:text-5xl xl:text-6xl lg:leading-[1.15] xl:leading-[1.15]">
+              Você não precisa enfrentar sozinha{" "}
               <span className="text-[#B80065]">
-                equilíbrio emocional
+                as mudanças
               </span>
-              {" "}e vida com propósito
+              {" "}que a vida trouxe.
             </h1>
 
             {/* 4. Subheadline detailing core transformation and target audiences */}
             <p className="text-base sm:text-lg lg:text-xl xl:text-2xl text-[#3A3A3A] leading-relaxed lg:leading-relaxed max-w-2xl xl:max-w-3xl mx-auto lg:mx-0 font-medium">
-              Acolhimento especializado na <strong className="text-[#1A1A1A]">Saúde Mental da Mulher</strong> (da gravidez e pós-parto à menopausa), no suporte a jovens e adultos com <strong className="text-[#1A1A1A]">Altas Habilidades / Superdotação</strong> e em <strong className="text-[#1A1A1A]">Orientação Parental</strong>.
+              Psicoterapia baseada em evidências para mulheres que vivem os desafios da maternidade, da perimenopausa e da menopausa, além de atendimento especializado para adolescentes e adultos com Altas Habilidades/Superdotação.
             </p>
 
             {/* 5. Primary CTA button */}
@@ -78,7 +78,7 @@ export function Hero() {
                   className="flex items-center justify-center gap-3"
                 >
                   <MessageCircle className="h-5 w-5 lg:h-6 lg:w-6 fill-current" />
-                  <span>Agende sua Sessão</span>
+                  <span>Agendar uma conversa</span>
                 </a>
               </Button>
             </div>
